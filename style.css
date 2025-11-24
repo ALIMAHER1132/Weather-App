@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 350px;
+    padding: 25px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.3);
+}
+
+h2 {
+    margin-bottom: 15px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.search-box button {
+    padding: 10px 15px;
+    border: none;
+    background: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.weather-box {
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+.weather-box img {
+    width: 100px;
+}
+
+.temp {
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.error {
+    color: #ff0000;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.sunny {
+    background: url('images/sunny.jpg') center/cover fixed;
+}
+
+.cloudy {
+    background: url('images/cloudy.jpg') center/cover fixed;
+}
+
+.rainy {
+    background: url('images/rainy.jpg') center/cover fixed;
+}
+
+.snowy {
+    background: url('images/snowy.jpg') center/cover fixed;
+}
+
+.mist {
+    background: url('images/mist.jpg') center/cover fixed;
+}
